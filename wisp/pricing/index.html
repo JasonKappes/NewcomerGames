@@ -1,265 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="utf-8">
-    <title>Wisp Pricing</title>
-    <meta name="description" content="Download and choose a Wisp subscription plan">
-    <meta name="keywords" content="Wisp pricing, Wisp subscription, subscription, Wisp plan, Buy Wisp, Download Wisp">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link href="../../css/vendors/aos.css" rel="stylesheet">
-    <link href="../../style.css" rel="stylesheet">
-    <link href="./pricing_style.css" rel="stylesheet">
-         <link rel="apple-touch-icon" sizes="180x180" href="../../images/Wisp-apple-touch.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="../../images/Wisp-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../../images/Wisp-16x16.png">
-    <script src="https://getlaunchlist.com/js/widget.js" defer></script>
+    <title>Redirecting to Wisp...</title>
+    <meta http-equiv="refresh" content="0; url=https://trywisp.gg/">
+    <link rel="canonical" href="https://trywisp.gg/">
+    <meta name="robots" content="noindex, follow">
+    <script>
+        window.location.href = "https://trywisp.gg/";
+    </script>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+        }
+        .container {
+            max-width: 400px;
+            padding: 2rem;
+        }
+        h1 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        a {
+            color: white;
+            text-decoration: underline;
+        }
+    </style>
 </head>
-
-<body class="font-inter antialiased bg-white text-gray-900 tracking-tight">
-
-    <!-- Page wrapper -->
-    <div class="flex flex-col min-h-screen overflow-hidden">
-
-        <!-- Site header -->
-        <header class="fixed w-full z-30 md:bg-opacity-90 transition duration-300 ease-in-out" x-data="{ top: true }" @scroll.window="top = window.pageYOffset > 10 ? false : true" :class="{ 'bg-white backdrop-blur-sm shadow-lg' : !top }">
-            <div class="max-w-6xl mx-auto px-5 sm:px-6">
-                <div class="flex items-center justify-between h-16 md:h-20">
-
-                    <!-- Site branding -->
-                    <div class="shrink-0 mr-4">
-                        <!-- Logo -->
-                        <a class="block" href="https://newcomergames.com" aria-label="Cruip">
-                            <img class="mx-auto rounded shadow-xl" src="../../images/NewcomerLogoTransparent.png" width="50" height="50" alt="Hero" />
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </header>
-
-        <!-- Page content -->
-        <main class="grow">
-            
-            <!-- Hero -->
-            <section class="relative">
-
-                <!-- Illustration behind hero content -->
-                <div class="absolute left-1/2 transform -translate-x-1/2 bottom-0 pointer-events-none -z-1 hidden" aria-hidden="true">
-                    <svg width="1360" height="578" viewBox="0 0 1360 578" xmlns="http://www.w3.org/2000/svg">
-                        <defs>
-                            <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="illustration-01">
-                                <stop stop-color="#FFF" offset="0%" />
-                                <stop stop-color="#EAEAEA" offset="77.402%" />
-                                <stop stop-color="#DFDFDF" offset="100%" />
-                            </linearGradient>
-                        </defs>
-                        <g fill="url(#illustration-01)" fill-rule="evenodd">
-                            <circle cx="1232" cy="128" r="128" />
-                            <circle cx="155" cy="443" r="64" />
-                        </g>
-                    </svg>
-                </div>
-
-                <div class="max-w-6xl mx-auto px-4 sm:px-6">
-
-                    <!-- Hero content -->
-                    <div class="pt-32 pb-12 md:pt-40 md:pb-20">
-
-                        <!-- Section header -->
-                        <div class="text-center pb-4 md:pb-5">
-                            <div class="flex justify-center mb-4" >
-                                <img src="../../images/StreamLogoBig.png" alt="Wisp Logo" class="max-w-full h-auto" style="max-width: 20%; height: auto;">
-                            </div>
-                            
-                            <div class="max-w-3xl mx-auto">
-                                <div class="max-w-xs mx-auto sm:max-w-none sm:flex sm:justify-center">
-                                </div>
-                            </div>
-                            <span style="font-family: 'Fredoka', sans-serif; font-size: 40px; font-weight: 500; color: #134e4a; line-height: 1.5; text-shadow: 2px 2px 4px rgba(173, 216, 230, 0.2);" data-aos="fade-in" data-aos-delay="150">
-                                Choose your companion plan and start learning languages with Wisp today. Unlimited usage.
-                            </span>
-                            <br>
-                        </div>
-
-                        <!-- Pricing images go here -->
-                        <div class="max-w-3xl mx-auto text-center" style="overflow: visible; position: relative;">
-                            <img src="../../images/v1Pricing.png" alt="Pricing Table" class="mx-auto" data-aos="fade-in" data-aos-delay="250" style="width: 250%; max-width: none; position: relative; left: 50%; transform: translateX(-50%);">
-                            <div class="flex justify-center mb-4" style="transform: translateX(165px); margin-top: -150px;">
-                                <a class="btn-hover color-purple" href="https://buy.stripe.com/9AQ6rT8mQbnb8jS28b" style="font-family: 'Fredoka', sans-serif; font-size: 1.5rem; padding: 1.25rem 3rem; font-weight: 500; width: 280px; text-align: center; margin-top: 5px !important;">Subscribe</a>
-                            </div>
-                            
-                            <style>
-                                @media screen and (max-width: 768px) {
-                                    .btn-hover.color-purple {
-                                        font-size: 1.05rem !important;
-                                        padding: 0.875rem 2.1rem !important;
-                                        width: 200px !important;
-                                    }
-                                }
-                            </style>
-                        </div>
-
-                        <!-- Buttons in separate container using same centering as logo -->
-                        <div class="text-center pb-4 md:pb-5">
-                            <div class="flex justify-center mb-4" style="transform: translateX(165px); margin-top: 100px;">
-                                <a class="btn-hover color-3" href="https://firebasestorage.googleapis.com/v0/b/wisp-134d6.appspot.com/o/updates%2Fwindows%2FWisp%20Setup.exe?alt=media" style="font-family: 'Fredoka', sans-serif; font-size: 1.5rem; padding: 1.25rem 3rem; white-space: nowrap; font-weight: 500; width: 280px; text-align: center;">Windows Download</a>
-                            </div>
-                        </div>
-
-                        
-                        <style>
-                            .grid {
-                                display: grid;
-                                grid-template-columns: 1fr 1fr;
-                                gap: 1rem;
-                            }
-                        </style>
-
-                        <!-- Add JavaScript for hover functionality -->
-                        <script>
-                            document.addEventListener('DOMContentLoaded', function() {
-                                const textItems = document.querySelectorAll('.pricing-text-item');
-                                const gifContainer = document.querySelector('.hover-gif-container');
-                                const featureGif = document.getElementById('feature-gif');
-                                const featureIcon = document.querySelector('.feature-icon');
-                                const featureTitle = document.querySelector('.feature-title');
-                                let hideTimeout;
-                                
-                                // Map feature names to their icon images
-                                const featureIcons = {
-                                    'Shine': 'tearLogoBig.png',
-                                    'Stream': 'StreamLogoBig.png',
-                                    'Chronicle': 'ChronicleLogoBig.png',
-                                    'Refresh': 'RefreshLogoBig.png'
-                                };
-                                
-                                // Add hover event listeners to each text item
-                                textItems.forEach(item => {
-                                    item.addEventListener('mouseenter', function() {
-                                        // Clear any existing timeout
-                                        if (hideTimeout) {
-                                            clearTimeout(hideTimeout);
-                                            hideTimeout = null;
-                                        }
-                                        
-                                        // Show the gif container
-                                        gifContainer.style.display = 'block';
-                                        
-                                        // Position the gif container near the hovered text
-                                        const rect = this.getBoundingClientRect();
-                                        const containerRect = document.querySelector('.pricing-text-overlays').getBoundingClientRect();
-                                        
-                                        // Calculate position relative to the container
-                                        // For vertical layout, position to the right of the text
-                                        const topPos = rect.top - containerRect.top;
-                                        const leftPos = rect.left - containerRect.left + rect.width + 70;
-                                        
-                                        // Set the position
-                                        gifContainer.style.top = `${topPos}px`;
-                                        gifContainer.style.left = `${leftPos}px`;
-                                        gifContainer.style.transform = 'translateY(-40%)';
-                                        
-                                        // Update the title based on which feature was hovered
-                                        const featureName = this.textContent;
-                                        featureTitle.textContent = featureName + ' Wisp';
-                                        
-                                        // Set the appropriate icon based on the feature
-                                        const iconName = featureIcons[featureName];
-                                        featureIcon.src = `../../images/${iconName}`;
-                                        
-                                        // Set the appropriate GIF based on the data-gif attribute
-                                        const gifName = this.getAttribute('data-gif');
-                                        featureGif.src = `../../images/${gifName}`;
-                                        console.log(`Showing ${featureName} feature with ${gifName} and icon ${iconName}`);
-                                        
-                                        // Add event listener to resize container once image is loaded
-                                        featureGif.onload = function() {
-                                            // Get the natural dimensions of the loaded GIF
-                                            const imgWidth = this.naturalWidth;
-                                            const imgHeight = this.naturalHeight;
-                                            
-                                            // Add padding for the title and container padding
-                                            const containerWidth = Math.min(imgWidth + 40, 800); // Max width of 800px
-                                            const containerHeight = Math.min(imgHeight + 80, 700); // Max height of 700px
-                                            
-                                            // Set container dimensions based on image size
-                                            gifContainer.style.width = `${containerWidth}px`;
-                                            gifContainer.style.height = `${containerHeight}px`;
-                                            
-                                            // Reposition after resize to ensure it's still properly aligned
-                                            const topPos = rect.top - containerRect.top;
-                                            const leftPos = rect.left - containerRect.left + rect.width + 70;
-                                            gifContainer.style.top = `${topPos}px`;
-                                            gifContainer.style.left = `${leftPos}px`;
-                                            gifContainer.style.transform = 'translateY(-40%)';
-                                        };
-                                        
-                                        // Make the gif container interactive
-                                        gifContainer.style.pointerEvents = 'auto';
-                                    });
-                                    
-                                    item.addEventListener('mouseleave', function() {
-                                        // Hide the gif container after a longer delay
-                                        hideTimeout = setTimeout(() => {
-                                            gifContainer.style.display = 'none';
-                                            gifContainer.style.pointerEvents = 'none';
-                                        }, 1000); // Increased to 1 second
-                                    });
-                                });
-                                
-                                // Prevent the gif from disappearing when hovering over it
-                                gifContainer.addEventListener('mouseenter', function() {
-                                    if (hideTimeout) {
-                                        clearTimeout(hideTimeout);
-                                        hideTimeout = null;
-                                    }
-                                    this.style.display = 'block';
-                                });
-                                
-                                gifContainer.addEventListener('mouseleave', function() {
-                                    hideTimeout = setTimeout(() => {
-                                        this.style.display = 'none';
-                                        this.style.pointerEvents = 'none';
-                                    }, 500);
-                                });
-                            });
-                        </script>
-
-                </div>						
-            </section>
-            
-        </main>
-
-        <!-- Site footer -->
-        <footer>
-            <div class="max-w-6xl mx-auto px-4 sm:px-6">
-
-                <!-- Bottom area -->
-                <div class="md:flex md:items-center md:justify-between py-4 md:py-8 border-t border-gray-200">
-
-                    <!-- Social links -->
-                    <ul class="flex mb-4 md:order-1 md:ml-4 md:mb-0">
-                        <li>
-                            <a class="flex justify-center items-center text-gray-600 hover:text-gray-900 bg-white hover:bg-white-100 rounded-full shadow transition duration-150 ease-in-out" href="https://twitter.com/NewcomerGames" aria-label="Twitter">
-                                <svg class="w-8 h-8 fill-current" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M24 11.5c-.6.3-1.2.4-1.9.5.7-.4 1.2-1 1.4-1.8-.6.4-1.3.6-2.1.8-.6-.6-1.5-1-2.4-1-1.7 0-3.2 1.5-3.2 3.3 0 .3 0 .5.1.7-2.7-.1-5.2-1.4-6.8-3.4-.3.5-.4 1-.4 1.7 0 1.1.6 2.1 1.5 2.7-.5 0-1-.2-1.5-.4 0 1.6 1.1 2.9 2.6 3.2-.3.1-.6.1-.9.1-.2 0-.4 0-.6-.1.4 1.3 1.6 2.3 3.1 2.3-1.1.9-2.5 1.4-4.1 1.4H8c1.5.9 3.2 1.5 5 1.5 6 0 9.3-5 9.3-9.3v-.4c.7-.5 1.3-1.1 1.7-1.8z" />
-                                </svg>
-                            </a>
-                        </li>
-                    </ul>
-
-                </div>
-
-            </div>
-        </footer>
-
+<body>
+    <div class="container">
+        <h1>Redirecting to Wisp...</h1>
+        <p>If you are not redirected automatically, <a href="https://trywisp.gg/">click here</a>.</p>
     </div>
-
-    <script src="../../js/vendors/alpinejs.min.js" defer></script>
-    <script src="../../js/vendors/aos.js"></script>
-    <script src="../../js/vendors/sticky.min.js"></script>
-    <script src="../../js/main.js"></script>
 </body>
-
 </html>

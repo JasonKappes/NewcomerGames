@@ -1,16 +1,21 @@
-# Simple HTML
+# newcomergames.com
 
-HTML landing page template designed by Cruip.
+Static site for Newcomer Inc., served by GitHub Pages (see `CNAME`).
 
-This HTML template is shipped with the (Tailwind CLI tool)[https://tailwindcss.com/docs/installation].
+| Path | Page |
+| --- | --- |
+| `/` | Homepage: Diglot's Hand, Wisp, Newcomer |
+| `/diglots-hand/support/` | Diglot's Hand support (App Store Support URL), English + Spanish |
+| `/diglots-hand/privacy/` | Diglot's Hand privacy policy (App Store Privacy Policy URL), English + Spanish |
+| `/newcomer/` | Newcomer game page |
+| `/NewcomerSupport.html`, `/NewcomerPrivacyPolicy.html` | Newcomer support and privacy (linked from its store listings; keep these URLs) |
+| `/wisp/` | Redirects to https://trywisp.gg |
+| `/team/`, `/partnerships/` | About and partnerships |
 
-* [Getting started](#getting-started)
+Every page uses `css/site.css` (plain CSS, no build step) and `js/site.js` + `js/fx.js`
+(the red dithered fog, scanlines and image dithering). `js/guys.js` adds the little sprite
+guys on the homepage and the Newcomer page. `js/lang.js` runs the EN/ES switch (`#en` / `#es`
+in the URL; no cookies). The font is Pixelify Sans from Google Fonts; the Diglot's Hand pages
+load no other third-party scripts.
 
-## Getting started
-
-* First, ensure that node.js & npm are both installed. If not, choose your OS and installation method from [this page](https://nodejs.org/en/download/package-manager/) and follow the instructions.
-* Next, use your command line to enter your project directory.
-* This template comes with a ready-to-use package file called `package.json`. You just need to run `npm install` to install all of the dependencies into your project.
-* When `npm` has finished with the install, run `npm run build` to recompile the `style.css` file in the root directory.
-
-You're ready to go! The most useful task for rapid development is `npm run dev`, which rebuild the CSS every time you make a change in the HML or JS files.
+`mockups/` holds the homepage design mockups. It is not linked from the site.

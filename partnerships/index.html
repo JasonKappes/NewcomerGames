@@ -3,20 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Partnerships — Newcomer Games</title>
-  <meta name="description" content="Jay builds educational software for universities, researchers and grant winners: games, learning companions, websites, prototypes, datasets and APIs.">
+  <title>Working Together — Newcomer Games</title>
+  <meta name="description" content="Newcomer Games is Jason Kappes, who collaborates with schools, researchers, startups and companies on educational games, simulations and interactive learning projects.">
   <link rel="canonical" href="https://newcomergames.com/partnerships/">
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-  <link href="/css/site.css" rel="stylesheet">
+  <link href="/css/site.css?v=3" rel="stylesheet">
   <style>
     .intro { text-align: center; }
+    .intro p { font-size: 20px; color: var(--muted); }
     .intro .btn-row { justify-content: center; margin-top: 22px; }
-    .contact-box { text-align: center; }
-    .prices { margin-top: 36px; }
+    .intro .email-line { margin: 14px 0 0; font-size: 18px; word-break: break-all; }
+
+    /* The contract: a quest card */
+    .quest { margin-top: 44px; }
+    .quest .tag { display: inline-block; padding: 2px 10px; background: var(--red); color: #fff; border: 3px solid #000; font-weight: 700; letter-spacing: 2px; font-size: 14px; box-shadow: 4px 4px 0 #000; rotate: -3deg; }
+    .quest h2 { margin: 14px 0 6px; font-size: clamp(24px, 4vw, 32px); text-shadow: 3px 3px 0 #000; }
+    .quest dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 16px; margin: 16px 0 0; }
+    .quest dt { color: var(--red); letter-spacing: 2px; font-size: 14px; padding-top: 3px; }
+    .quest dd { margin: 0; }
+    @media (max-width: 520px) { .quest dl { grid-template-columns: minmax(0, 1fr); gap: 2px; } .quest dd { margin-bottom: 10px; } }
+
+    .clients { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 28px 24px; }
+    .clients .panel h3 { margin: 0 0 6px; font-size: 22px; }
+    .clients .panel p { margin: 0; color: var(--muted); }
+
+    .steps { list-style: none; padding: 0; margin: 0; counter-reset: s; display: grid; gap: 18px; }
+    .steps li { counter-increment: s; display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 14px; align-items: start; }
+    .steps li::before { content: counter(s); display: grid; place-items: center; width: 44px; height: 44px; background: var(--mult); border-radius: 8px; box-shadow: 0 4px color-mix(in srgb, var(--mult), #000 35%); font-weight: 700; font-size: 22px; }
+    .steps b { display: block; color: var(--strong); }
+    .steps span { color: var(--muted); }
+
     .prices summary { cursor: pointer; font-size: 22px; font-weight: 700; color: var(--strong); }
     .prices summary::marker { color: var(--red); }
     .price { padding: 14px 0; border-bottom: 2px dashed var(--red-dim); }
@@ -24,38 +44,80 @@
     .price b { display: block; color: var(--strong); }
     .price .amt { color: var(--red); }
     .price p { margin: 4px 0 0; color: var(--muted); }
-    .list { list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; }
+    .prices small { color: var(--muted); }
+
+    .list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
     .list li { padding-left: 22px; position: relative; }
     .list li::before { content: "♦"; position: absolute; left: 0; color: var(--red); }
     .list b { color: var(--strong); }
-    small { color: var(--muted); }
+
+    .cta { text-align: center; margin-top: 64px; }
+    .cta h2 { font-size: clamp(28px, 5vw, 44px); margin: 0 0 10px; text-shadow: 0 5px 0 var(--red-dim), 0 9px 0 #000; }
+    .cta p { color: var(--muted); margin: 0 0 20px; }
+    .cta .btn-row { justify-content: center; }
+    .cta .email { display: inline-block; margin-top: 16px; word-break: break-all; }
   </style>
 </head>
 <body>
   <header class="site-header"><div class="wrap">
     <a class="brand" href="/"><img src="/images/NewcomerLogoTransparent.png" alt="" width="36" height="36"><span>Newcomer Games</span></a>
-    <nav class="site-nav" aria-label="Main"><a href="/#games">Games</a><a href="/team/">About</a><a href="/partnerships/" aria-current="page">Partnerships</a></nav>
+    <nav class="site-nav" aria-label="Main"><a href="/#games">Games</a><a href="/partnerships/" aria-current="page">Working together</a><a href="/team/">About</a></nav>
   </div></header>
 
   <main>
     <div class="wrap read">
       <div class="title">
-        <div class="kicker">Partnerships</div>
-        <h1>LET'S CREATE TOGETHER</h1>
+        <div class="kicker">Collaborations</div>
+        <h1>WORKING TOGETHER</h1>
       </div>
 
       <section class="intro">
-        <p>We bring your educational ideas to life. From full-stack applications to interactive prototypes, <a href="/team/">Jay</a> is an engineer who helps universities, researchers and grant winners build, release and scale their projects.</p>
-        <div class="btn-row"><a class="btn play" href="https://calendly.com/jasonkappes656/30min" target="_blank" rel="noopener noreferrer">Book a meeting</a><a class="btn ghost" href="#prices">See the prices</a></div>
+        <p>I'm always looking for interesting projects in education. If you're a school, researcher, startup or company working on a new way to help people learn, I'd love to hear about it and help build it.</p>
+        <div class="btn-row"><a class="btn disc" href="mailto:jasonkappes656@gmail.com?subject=Collaboration">Get in touch</a></div>
+        <p class="email-line"><a href="mailto:jasonkappes656@gmail.com?subject=Collaboration">jasonkappes656@gmail.com</a></p>
       </section>
 
-      <section class="contact-box">
-        <p style="margin:0 0 6px">Email Jay:</p>
-        <a class="email" href="mailto:jasonkappes656@gmail.com">jasonkappes656@gmail.com</a>
+      <section class="panel quest" aria-label="The kind of project I like">
+        <span class="tag">CO-OP QUEST</span>
+        <h2>Build a learning experience people actually finish</h2>
+        <dl>
+          <dt>PARTY</dt><dd>You, plus a school, university, startup, company, museum or nonprofit</dd>
+          <dt>OBJECTIVE</dt><dd>Turn a lesson, course or training into a game, app or interactive experience</dd>
+          <dt>PLATFORMS</dt><dd>Web, Windows, Mac, iPhone, Android, classroom screens</dd>
+          <dt>REWARD</dt><dd>People who learn more, and come back</dd>
+        </dl>
       </section>
 
-      <details class="panel prices" id="prices">
-        <summary>Prices</summary>
+      <h2 class="section-title">What I build</h2>
+      <div class="grid-3">
+        <div><h3>Educational games</h3><p>2D and 3D games that teach a subject, from quick classroom games to full releases.</p></div>
+        <div><h3>Training simulations</h3><p>Role-play and scenario practice for onboarding, safety, sales or customer service.</p></div>
+        <div><h3>Interactive experiences</h3><p>Web activities, kiosks and exhibits for classrooms, events and museums.</p></div>
+        <div><h3>Learning companions</h3><p>AI tutors, assistants and characters that use local or cloud language models.</p></div>
+        <div><h3>Prototypes and demos</h3><p>Fast proofs of concept for grant applications, pilots and pitches.</p></div>
+        <div><h3>Data and APIs</h3><p>Educational datasets, content tools and APIs for researchers and platforms.</p></div>
+      </div>
+
+      <h2 class="section-title">Who I'd love to work with</h2>
+      <div class="clients">
+        <div class="panel"><h3>Schools</h3><p>Games and activities that fit your curriculum and your classroom devices.</p></div>
+        <div class="panel"><h3>Universities and researchers</h3><p>Study tools, grant projects (SBIR, Tools Competition) and research prototypes.</p></div>
+        <div class="panel"><h3>Education startups</h3><p>MVPs, game features and prototypes to launch your product or raise your next round.</p></div>
+        <div class="panel"><h3>Companies</h3><p>Training and onboarding your team will actually play through.</p></div>
+        <div class="panel"><h3>Nonprofits and museums</h3><p>Exhibits, outreach and public learning experiences.</p></div>
+      </div>
+
+      <h2 class="section-title">How it works</h2>
+      <ol class="steps">
+        <li><div><b>Say hello</b><span>Tell me about your idea, who it's for and where it stands.</span></div></li>
+        <li><div><b>Plan it together</b><span>I shape the project with you: milestones, a timeline and a budget.</span></div></li>
+        <li><div><b>Build</b><span>You get playable builds at every milestone, so there are no surprises.</span></div></li>
+        <li><div><b>Launch</b><span>I release it on your platforms, and can keep improving it after launch.</span></div></li>
+      </ol>
+
+      <h2 class="section-title">Budgets</h2>
+      <details class="panel prices">
+        <summary>See typical project budgets</summary>
         <div class="price"><b>Concept prototypes (0–4 weeks) <span class="amt">$2,000–$8,000</span></b><p>Quick proof-of-concept builds to test ideas and win funding.</p></div>
         <div class="price"><b>Polished demos (1–3 months) <span class="amt">$8,000–$20,000</span></b><p>Refined prototypes with the core features built.</p></div>
         <div class="price"><b>Small grant projects and MVPs (3–6 months) <span class="amt">$20,000–$80,000</span></b><p>Full-featured applications ready for a first release.</p></div>
@@ -63,31 +125,23 @@
         <small>Prices depend on the project's scope, requirements and the number of developers needed.</small>
       </details>
 
-      <h2 class="section-title">What we build</h2>
-      <div class="grid-3">
-        <div><h3>Learning companions</h3><p>AI assistants, companions and agents for learning, using local or cloud LLMs.</p></div>
-        <div><h3>Games and simulations</h3><p>2D and 3D educational games and simulations for the web, Windows, Mac, Linux and mobile.</p></div>
-        <div><h3>Websites</h3><p>Educational websites, chatbots, and learning management systems.</p></div>
-        <div><h3>Prototypes</h3><p>Prototypes and tech demos, built and published in days.</p></div>
-        <div><h3>Datasets</h3><p>Cleaning, storing and hosting educational datasets for researchers and companies.</p></div>
-        <div><h3>APIs</h3><p>APIs built and hosted for administrators, researchers and companies.</p></div>
-      </div>
-
-      <h2 class="section-title">Portfolio</h2>
+      <h2 class="section-title">Track record</h2>
       <ul class="list">
-        <li><b><a href="https://store.steampowered.com/app/2063790/Newcomer__A_Language_Learning_RPG/">Newcomer</a></b>: a Kickstarter-funded language learning RPG. Learn and practice 9 languages in task-based conversations.</li>
-        <li><b><a href="https://trywisp.gg/">Wisp</a></b>: a desktop companion for learning languages from video games. Wisp translates, defines and reads aloud the text in your games.</li>
+        <li><b>PhD researchers at Michigan State University</b>: contract development for a university research project, built to the researchers' spec.</li>
+        <li><b>A venture-backed language learning platform</b>: one of the first three engineers on the team that built the platform and shipped it to multiple school districts, reaching 10,000 students.</li>
+        <li><b><a href="/newcomer/">Newcomer</a></b>: a Kickstarter-funded language learning RPG on Steam. Practice 9 languages in task-based conversations.</li>
+        <li><b><a href="https://trywisp.gg/">Wisp</a></b>: a desktop companion that translates, defines and reads aloud the text in your PC games.</li>
         <li><b><a href="/diglots-hand/support/">Diglot's Hand</a></b>: an iPhone card game where you learn a language by building sentences against the clock.</li>
+        <li><b>About me</b>: I'm <a href="/team/">Jason Kappes</a>. I previously worked on SiriusXM software and have shipped educational apps used around the world.</li>
       </ul>
 
-      <h2 class="section-title">Why partner with us?</h2>
-      <ul class="list">
-        <li><b>Technical skill:</b> a history of building full-stack educational applications, solo and in teams.</li>
-        <li><b>Track record:</b> has shipped or contributed to several educational applications used internationally, across many platforms.</li>
-        <li><b>Commitment to impact:</b> focused on tools that make a real difference in education and research.</li>
-        <li><b>Availability:</b> available seven days a week.</li>
-        <li><b>Timeline:</b> your SBIR, Tools Competition or grant project delivered on time.</li>
-      </ul>
+      <section class="cta">
+        <h2>GOT AN IDEA?</h2>
+        <p>Tell me what you're working on. If it helps people learn, I'd like to hear about it.</p>
+        <div class="btn-row"><a class="btn disc" href="mailto:jasonkappes656@gmail.com?subject=Collaboration">Get in touch</a></div>
+        <a class="email" href="mailto:jasonkappes656@gmail.com?subject=Collaboration">jasonkappes656@gmail.com</a>
+      </section>
+      <div class="ground" data-floor="3" data-scale="3" style="margin-top:50px"></div>
     </div>
   </main>
 
@@ -98,5 +152,6 @@
 
   <script src="/js/fx.js"></script>
   <script src="/js/site.js"></script>
+  <script src="/js/guys.js"></script>
 </body>
 </html>

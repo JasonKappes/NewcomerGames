@@ -47,7 +47,7 @@ body {
   position: fixed; inset: 0; pointer-events: none; z-index: 60;
   background: repeating-linear-gradient(to bottom, #0000 0 2px, #00000030 2px 3px), radial-gradient(ellipse at center, #0000 55%, #000b);
 }
-body > :not(#fog):not(.scan) { position: relative; z-index: 1; }
+body > :not(#fog):not(.scan):not(dialog) { position: relative; z-index: 1; }
 
 a { color: var(--link); text-underline-offset: 3px; }
 a:hover { color: var(--strong); }
@@ -97,6 +97,12 @@ main { flex: 1; padding: 24px 0 56px; }
 .game .sub, .sub { color: var(--red); font-size: 13px; letter-spacing: 2px; text-transform: uppercase; }
 .game h2 { margin: 4px 0 6px; font-size: 30px; text-shadow: 3px 3px 0 #000; }
 .game p { margin: 0 0 18px; color: var(--muted); flex: 1; }
+
+/* Homepage "Hire us" banner */
+.hire { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 28px; margin: 20px 0 40px; }
+.hire > div:first-child { flex: 1 1 420px; }
+.hire h2 { margin: 4px 0 6px; font-size: clamp(24px, 3.5vw, 32px); text-shadow: 3px 3px 0 #000; }
+.hire p { margin: 0; color: var(--muted); }
 
 .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 32px 24px; }
 .grid-3 h3 { margin: 0 0 6px; font-size: 22px; }
@@ -155,6 +161,20 @@ main { flex: 1; padding: 24px 0 56px; }
 
 /* With JS on, show only the chosen language. Without JS, both stay visible. */
 html.js [data-lang]:not(.is-active) { display: none; }
+
+/* Trailer pop-up (js/trailer.js) */
+dialog.trailer { padding: 0; border: 0; background: transparent; overflow: visible; max-width: none; max-height: none; }
+dialog.trailer::backdrop { background: #000d; }
+.trailer-box { border: 3px solid #000; box-shadow: 0 0 0 3px var(--red-dim), 12px 14px 0 3px #000; background: #000; }
+.trailer-box video, .trailer-box iframe { display: block; border: 0; width: 100%; height: 100%; }
+.trailer-box.tall { height: min(84vh, 1280px); aspect-ratio: 9 / 16; max-width: 92vw; }
+.trailer-box.wide { width: min(960px, 92vw); aspect-ratio: 16 / 9; }
+.trailer-close {
+  position: absolute; top: -18px; right: -18px; z-index: 2; width: 44px; height: 44px; border: 0; border-radius: 10px;
+  background: var(--mult); color: #fff; font: inherit; font-size: 30px; line-height: 1; cursor: pointer;
+  box-shadow: 0 4px color-mix(in srgb, var(--mult), #000 35%);
+}
+@media (max-width: 520px) { .trailer-close { top: -54px; right: 0; } }
 
 /* Floor for the little sprite guys (js/guys.js) */
 .ground { height: 0; }

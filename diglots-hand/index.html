@@ -1,12 +1,187 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3C5LBFZ7GE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3C5LBFZ7GE');
+  </script>
   <meta charset="utf-8">
-  <title>Diglot's Hand</title>
-  <meta http-equiv="refresh" content="0; url=/diglots-hand/support/">
-  <link rel="canonical" href="https://newcomergames.com/diglots-hand/support/">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Diglot's Hand: a card game where every hand is a sentence</title>
+  <meta name="description" content="Diglot's Hand is a sentence-building roguelite for iPhone where every new word you learn helps pay off a debt. Fill the gaps with your word cards, grow your combo and beat the clock. Coming soon.">
+  <link rel="canonical" href="https://newcomergames.com/diglots-hand/">
+
+  <!-- Link previews (iMessage, Discord, X, Facebook, Slack...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Newcomer Games">
+  <meta property="og:title" content="Diglot's Hand: watch the trailer">
+  <meta property="og:description" content="A sentence-building roguelite where every new word you learn helps pay off a debt. Coming soon to iPhone.">
+  <meta property="og:url" content="https://newcomergames.com/diglots-hand/">
+  <meta property="og:image" content="https://newcomergames.com/images/diglots-hand-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A hooded figure with red eyes beside a screen of Diglot's Hand">
+  <meta property="og:video" content="https://newcomergames.com/images/diglots-hand-trailer.mp4">
+  <meta property="og:video:type" content="video/mp4">
+  <meta property="og:video:width" content="720">
+  <meta property="og:video:height" content="1280">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@NewcomerGames">
+  <meta name="twitter:title" content="Diglot's Hand: watch the trailer">
+  <meta name="twitter:description" content="A sentence-building roguelite where every new word you learn helps pay off a debt. Coming soon to iPhone.">
+  <meta name="twitter:image" content="https://newcomergames.com/images/diglots-hand-share.jpg">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="/css/site.css?v=3" rel="stylesheet">
+  <style>
+    .title { padding-bottom: 4vh; }
+    .hero { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 48px; align-items: center; }
+    .player { position: relative; aspect-ratio: 9 / 16; width: 100%; padding: 0; overflow: hidden; background: #000; scroll-margin-top: 16px; }
+    .player video { display: block; width: 100%; height: 100%; object-fit: contain; background: #000; }
+    .play-btn {
+      position: absolute; inset: 0; margin: auto; width: 96px; height: 96px; border: 0; border-radius: 18px; cursor: pointer;
+      background: var(--mult); color: #fff; box-shadow: 0 6px color-mix(in srgb, var(--mult), #000 35%), 0 0 0 4px #000, 0 12px 30px #000;
+    }
+    .play-btn svg { width: 40px; height: 40px; margin-left: 6px; }
+    .play-btn:active { transform: translateY(4px); box-shadow: 0 2px color-mix(in srgb, var(--mult), #000 35%), 0 0 0 4px #000; }
+    @media (hover: hover) { .play-btn:hover { filter: brightness(1.2); } }
+    .sound-btn {
+      position: absolute; left: 50%; bottom: 64px; transform: translateX(-50%); border: 0; border-radius: 10px; cursor: pointer;
+      padding: 10px 16px; font: inherit; font-size: 17px; background: var(--mult); color: #fff;
+      box-shadow: 0 4px color-mix(in srgb, var(--mult), #000 35%), 0 0 0 3px #000;
+    }
+    .player[data-state="idle"] .sound-btn, .player:not([data-state="idle"]) .play-btn { display: none; }
+    .player .sound-btn[hidden] { display: none; }
+    .pitch .lede { font-size: 22px; margin: 0 0 20px; color: var(--strong); }
+    .pitch p { color: var(--muted); }
+    .pitch .btn-row { margin-top: 26px; }
+    .story { margin-top: 70px; }
+    .story p { font-size: 19px; }
+    .grid-3 { margin-top: 10px; }
+    .soon { margin-top: 70px; text-align: center; }
+    .soon p { color: var(--muted); max-width: 560px; margin: 10px auto 22px; }
+    .soon .btn-row { justify-content: center; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; gap: 36px; }
+      .player { max-width: 360px; margin: 0 auto; }
+    }
+  </style>
 </head>
 <body>
-  <p><a href="/diglots-hand/support/">Diglot's Hand — Support</a></p>
+  <header class="site-header"><div class="wrap">
+    <a class="brand" href="/"><img src="/images/NewcomerLogoTransparent.png" alt="" width="36" height="36"><span>Newcomer Games</span></a>
+    <nav class="site-nav" aria-label="Main"><a href="/#games">Games</a><a href="/partnerships/">Working together</a><a href="/team/">About</a></nav>
+  </div></header>
+
+  <main>
+    <div class="wrap">
+      <div class="title">
+        <div class="kicker">Coming soon · iPhone</div>
+        <h1>Diglot's Hand</h1>
+        <p>A sentence-building roguelite where every new word you learn helps pay off a debt.</p>
+      </div>
+
+      <section class="hero">
+        <div class="panel player" id="trailer" data-state="idle">
+          <video preload="none" playsinline controls poster="/images/diglots-hand-trailer-poster.jpg" aria-label="Diglot's Hand trailer">
+            <source src="/images/diglots-hand-trailer.mp4" type="video/mp4">
+          </video>
+          <button class="play-btn" type="button" aria-label="Play the trailer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h3v2h3v2h3v2h3v2h2v2h-2v2h-3v2h-3v2H8v2H5z"/></svg></button>
+          <button class="sound-btn" type="button" hidden>Tap for sound</button>
+        </div>
+
+        <div class="pitch">
+          <p class="lede">Every hand you play is a sentence in your new language. Fill the gaps with the right words before the clock runs out.</p>
+          <p>Every deck you open brings a fresh pack of new words, and every stage puts them straight to work. Keep playing and your hand keeps growing, deck by deck, until you've learned the 500 most common words in your new language. The more words you really know, the bigger your combo and the higher you score.</p>
+          <div class="btn-row">
+            <a class="btn disc" href="#trailer" data-play>Watch the trailer</a>
+            <a class="btn ghost" href="https://x.com/NewcomerGames">Follow for updates</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="story wrap read" style="padding:0">
+        <h2 class="section-title">Your friend owes money</h2>
+        <p>PRISM keeps borrowing money to buy gifts for LUX, and he borrows it from the wrong guy: a hooded loan shark who always comes to collect. Every stage you win is a payment on the loan. At the end of each deck, it's collection day, and the lender shows up in person.</p>
+      </section>
+
+      <h2 class="section-title">How it plays</h2>
+      <div class="grid-3">
+        <div><h3>Learn, then play</h3><p>Each stage opens with a short lesson: a pack of new word cards to claim, then you use them under pressure.</p></div>
+        <div><h3>Hear every word</h3><p>Words and sentences are read aloud by real voices, so you learn how the language sounds as you play.</p></div>
+        <div><h3>Watch words grow</h3><p>Every card levels up in speed, accuracy and memory. Your collection shows each word you've mastered.</p></div>
+        <div><h3>Grammar you keep</h3><p>When a stage teaches something new, you keep a short note you can read again anytime.</p></div>
+        <div><h3>Say it out loud</h3><p>Speak words to claim them and read your letters out loud. It all runs on your phone.</p></div>
+        <div><h3>Quick rounds</h3><p>Blitz modes let you rebuild whole sentences from shuffled tiles when you only have a minute.</p></div>
+      </div>
+
+      <section class="soon">
+        <h2 class="section-title">Coming soon to iPhone</h2>
+        <p>Diglot's Hand is almost ready. Follow along on X, or send me an email and I'll tell you when it's out.</p>
+        <div class="btn-row">
+          <a class="btn disc" href="mailto:jasonkappes656@gmail.com?subject=Tell%20me%20when%20Diglot's%20Hand%20is%20out">Email me when it's out</a>
+          <a class="btn ghost" href="/diglots-hand/support/">Support</a>
+        </div>
+      </section>
+      <div class="ground" data-floor="2" data-scale="3" style="margin-top:60px"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="wrap">
+    <span>&copy; 2026 Newcomer Inc.</span>
+    <ul><li><a href="/diglots-hand/support/">Support</a></li><li><a href="/diglots-hand/privacy/">Privacy</a></li><li><a href="https://x.com/NewcomerGames">X</a></li></ul>
+  </div></footer>
+
+  <script>
+    // The trailer player. A link to /diglots-hand/#trailer starts it as soon as
+    // the page opens. Browsers only allow sound after a tap, so if playing with
+    // sound is blocked it plays muted and shows a "Tap for sound" button.
+    (function () {
+      var box = document.getElementById("trailer");
+      var v = box.querySelector("video");
+      var sound = box.querySelector(".sound-btn");
+
+      function play(withSound) {
+        box.dataset.state = "playing";
+        v.muted = !withSound;
+        var p = v.play();
+        if (p && p.catch) p.catch(function () {
+          if (!withSound) { box.dataset.state = "idle"; return; }
+          v.muted = true;
+          sound.hidden = false;
+          v.play().catch(function () { box.dataset.state = "idle"; });
+        });
+      }
+
+      box.querySelector(".play-btn").addEventListener("click", function () { play(true); });
+      sound.addEventListener("click", function () { v.muted = false; sound.hidden = true; v.play(); });
+      v.addEventListener("volumechange", function () { if (!v.muted) sound.hidden = true; });
+      v.addEventListener("play", function () { box.dataset.state = "playing"; });
+      document.querySelectorAll("[data-play]").forEach(function (a) {
+        a.addEventListener("click", function (e) {
+          e.preventDefault();
+          box.scrollIntoView({ behavior: "smooth", block: "center" });
+          play(true);
+        });
+      });
+
+      if (location.hash === "#trailer") {
+        v.preload = "auto";
+        box.scrollIntoView({ block: "center" });
+        play(true);
+      }
+    })();
+  </script>
+  <script src="/js/fx.js"></script>
+  <script src="/js/site.js"></script>
+  <script src="/js/guys.js"></script>
 </body>
 </html>

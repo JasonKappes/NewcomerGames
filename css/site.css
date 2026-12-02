@@ -98,6 +98,19 @@ main { flex: 1; padding: 24px 0 56px; }
 .game h2 { margin: 4px 0 6px; font-size: 30px; text-shadow: 3px 3px 0 #000; }
 .game p { margin: 0 0 18px; color: var(--muted); flex: 1; }
 
+/* "Funded on Kickstarter" chip next to a card's platform line */
+.sub-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.ks-chip {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: #05ce78; color: #04150d; border-radius: 7px; padding: 3px 10px 2px;
+  font-size: 14px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; text-decoration: none;
+  box-shadow: 0 3px #037a47; transition: transform .08s ease-out, box-shadow .08s ease-out, filter .12s;
+}
+.ks-chip:hover { color: #04150d; }
+.ks-chip:active { transform: translateY(2px); box-shadow: 0 1px #037a47; }
+@media (hover: hover) { .ks-chip:hover { filter: brightness(1.15); } }
+.ks-chip svg { width: 1em; height: 1em; flex: none; shape-rendering: crispEdges; }
+
 /* Homepage "Hire us" banner */
 .hire { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 28px; margin: 20px 0 40px; }
 .hire > div:first-child { flex: 1 1 420px; }

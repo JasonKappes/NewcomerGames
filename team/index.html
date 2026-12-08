@@ -29,6 +29,55 @@
     .person p { margin: 0 0 18px; }
     .thanks { color: var(--muted); }
   </style>
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "url": "https://newcomergames.com/team/",
+        "mainEntity": {
+          "@id": "https://newcomergames.com/team/#jason"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://newcomergames.com/team/#jason",
+        "name": "Jason Kappes",
+        "jobTitle": "Founder",
+        "worksFor": {
+          "@id": "https://newcomergames.com/#org"
+        },
+        "url": "https://newcomergames.com/team/",
+        "image": "https://newcomergames.com/images/Jason.png",
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Chicago, IL"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/jason-kappes/",
+          "https://github.com/JasonKappes",
+          "https://x.com/NewcomerGames"
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://newcomergames.com/#org",
+        "name": "Newcomer Games",
+        "legalName": "Newcomer Inc.",
+        "url": "https://newcomergames.com/",
+        "logo": "https://newcomergames.com/images/android-chrome-512x512.png",
+        "description": "Newcomer Games makes videogames for learning languages.",
+        "founder": {
+          "@id": "https://newcomergames.com/team/#jason"
+        },
+        "sameAs": [
+          "https://x.com/NewcomerGames"
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <header class="site-header"><div class="wrap">

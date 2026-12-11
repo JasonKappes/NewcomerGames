@@ -4,7 +4,8 @@ Static site for Newcomer Inc., served by GitHub Pages (see `CNAME`).
 
 | Path | Page |
 | --- | --- |
-| `/` | Homepage: Diglot's Hand, Wisp, Newcomer |
+| `/` | Homepage: Diglot's Hand, Wisp, Newcomer, then Other projects (Ebbing) |
+| `/ebbing/` | Ebbing page: a voice-first memory app (not a game), with its learning science |
 | `/diglots-hand/support/` | Diglot's Hand support (App Store Support URL), English + Spanish |
 | `/diglots-hand/privacy/` | Diglot's Hand privacy policy (App Store Privacy Policy URL), English + Spanish |
 | `/newcomer/` | Newcomer game page |
